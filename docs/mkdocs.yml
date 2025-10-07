@@ -205,6 +205,8 @@ nav:
 
   - Guides:
     - guides/index.md
+    - Use-case blueprints:
+      - Running pattern insights: guides/running-pattern-insights.md
     - Agent development:
       - Overview: agents/overview.md
       - Run an agent: agents/run_agents.md
