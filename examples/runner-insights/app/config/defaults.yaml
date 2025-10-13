@@ -1,0 +1,26 @@
+weeks_window: 8
+warmup_weeks: 2
+h3:
+  resolution: 10
+  time_bucket_s: 30
+companionship:
+  d_max_m: 40
+  time_lag_s: 20
+  speed_tol_ratio: 0.12
+  heading_tol_deg: 30
+  min_episode_s: 240
+  group_threshold: 10
+intensity:
+  z4_min_bpm: null
+  z5_min_bpm: null
+  cs_pct_high: 1.03
+routine:
+  min_sessions: 4
+exploration:
+  novel_window_weeks: 8
+recovery:
+  baseline_days: 28
+  hrv_roll_mean_d: 7
+privacy:
+  drop_raw_latlon: true
+  home_mask_radius_m: 200
