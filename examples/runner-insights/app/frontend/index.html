@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Runner Insights Prototype</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Runner Insights Prototype</h1>
+      <p>Upload your data, compute the five signature metrics, and validate the service concept.</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>1. Upload data</h2>
+        <form id="apple-form">
+          <label>Apple Health export.zip</label>
+          <input type="file" name="file" accept="application/zip" required />
+          <button type="submit">Upload Apple Health</button>
+        </form>
+        <form id="excel-form">
+          <label>Excel supplement (zip or directory dump)</label>
+          <input type="file" name="files" multiple />
+          <button type="submit">Upload Excel</button>
+        </form>
+        <div id="upload-log" class="log"></div>
+      </section>
+
+      <section class="card">
+        <h2>2. Compute metrics</h2>
+        <form id="compute-form">
+          <label>Analysis window (weeks)</label>
+          <input type="number" id="window-weeks" name="window_weeks" value="8" min="4" max="24" />
+          <button type="submit">Run computation</button>
+        </form>
+        <div id="compute-status" class="log"></div>
+      </section>
+
+      <section class="card">
+        <h2>3. Results</h2>
+        <div id="score-cards" class="score-grid"></div>
+        <div class="downloads">
+          <button data-name="summary" class="download">Download Summary CSV</button>
+          <button data-name="companionship" class="download">Companionship CSV</button>
+          <button data-name="routine" class="download">Routine CSV</button>
+          <button data-name="intensity" class="download">Intensity CSV</button>
+          <button data-name="exploration" class="download">Exploration CSV</button>
+          <button data-name="recovery" class="download">Recovery CSV</button>
+        </div>
+        <details>
+          <summary>Reliability badges &amp; detail</summary>
+          <pre id="detail-json"></pre>
+        </details>
+      </section>
+    </main>
+
+    <script src="/static/app.js" type="module"></script>
+  </body>
+</html>
